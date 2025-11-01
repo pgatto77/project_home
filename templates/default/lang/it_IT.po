@@ -1,0 +1,118 @@
+# 
+# Translators:
+# Alfio Salvatore D'Urso, 2025
+# Davide Rizzo <amicofree@yahoo.it>, 2017
+# Luca Colombo <luca.colombo@newvisibility.it>, 2013
+# Nicola Saponieri <nikkio73@gmail.com>, 2020
+# Stefano Adami <stefano.adami93@gmail.com>, 2017
+# Stefano <sabas88@gmail.com>, 2022
+# stefano <stefano.franzin@gmail.com>, 2017
+msgid ""
+msgstr ""
+"Project-Id-Version: ProjectSend\n"
+"POT-Creation-Date: 2024-11-12 20:40-0300\n"
+"PO-Revision-Date: 2013-03-21 10:56+0000\n"
+"Last-Translator: Alfio Salvatore D'Urso, 2025\n"
+"Language-Team: Italian (Italy) (http://app.transifex.com/subwaydesign/projectsend/language/it_IT/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: _e;__\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: public-download.php:2
+msgid "File information"
+msgstr "Informazioni sul file"
+
+#: public-download.php:41 public-list.php:116 public-list.php:181
+#: template.php:150 template.php:228
+msgid "Preview"
+msgstr "Anteprima"
+
+#: public-download.php:77
+msgid "Download file"
+msgstr "Scarica file"
+
+#: public-list.php:8 template.php:33
+msgid "Your search keywords returned no results."
+msgstr "I termini di ricerca non hanno prodotto risultati."
+
+#: public-list.php:10 template.php:40
+msgid "There are no files available."
+msgstr "Non ci sono file disponibili."
+
+#: public-list.php:37
+msgid "Not in any group"
+msgstr "In nessun gruppo"
+
+#: public-list.php:64
+msgid "About this group"
+msgstr "Informazioni sul gruppo"
+
+#: public-list.php:86 template.php:120
+msgid "Title"
+msgstr "Titolo"
+
+#: public-list.php:89 template.php:123
+msgid "Type"
+msgstr "Tipo"
+
+#: public-list.php:95 template.php:129
+msgid "Description"
+msgstr "Descrizione"
+
+#: public-list.php:102 template.php:136
+msgid "Size"
+msgstr "Dimensione"
+
+#: public-list.php:109 template.php:143
+msgid "Date"
+msgstr "Data"
+
+#: public-list.php:112 template.php:146
+msgid "Expiry"
+msgstr "Termine"
+
+#: public-list.php:121 public-list.php:193 template.php:154 template.php:240
+msgid "Download"
+msgstr "Download"
+
+#: public-list.php:163 template.php:210
+msgid "Never"
+msgstr "Mai"
+
+#: public-list.php:190 template.php:237
+msgid "File expired"
+msgstr "File scaduto"
+
+#: public-list.php:200
+msgid "Direct link"
+msgstr "Link diretto"
+
+#: template.php:22
+msgid "File downloads"
+msgstr "File scaricati"
+
+#: template.php:36
+msgid "The filters you selected returned no results."
+msgstr "I filtri selezionati non hanno restituito alcun risultato."
+
+#: template.php:49
+msgid "Upload file"
+msgstr "Carica file"
+
+#: template.php:73
+msgid "All categories"
+msgstr "Tutte le categorie"
+
+#: template.php:82
+msgid "Select action"
+msgstr "Seleziona azione"
+
+#: template.php:83
+msgid "Download zipped"
+msgstr "Scarica come archivio compresso"
