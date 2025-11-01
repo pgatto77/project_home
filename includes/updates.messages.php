@@ -11,10 +11,14 @@
     // If any update was made to the database structure, show the message
 	if (get_option('show_upgrade_success_message') == 'true' && current_role_in(['System Administrator', 'Account Manager', 'Uploader'])) {
 ?>
-        <div class="row">
+
+<?php
+/**  rimosso banner pubblicitario da PGatto.
+       <div class="row">
             <div class="col-sm-12">
-                <div id="donations_message">
-                    <p id="db_upgraded"><i class="fa fa-info-circle"></i> <?php _e('The database was updated to support this version of the software.', 'cftp_admin'); ?> <a href="https://www.projectsend.org/change-log/" class="text-decoration-underline" target="_blank"><?php _e('View change log','cftp_admin'); ?></a></p>
+              <div id="donations_message">
+  
+				<p id="db_upgraded"><i class="fa fa-info-circle"></i> <?php _e('The database was updated to support this version of the software.', 'cftp_admin'); ?> <a href="https://www.projectsend.org/change-log/" class="text-decoration-underline" target="_blank"><?php _e('View change log','cftp_admin'); ?></a></p>
                     <h3><strong><?php _e('Do you want to support ProjectSend?', 'cftp_admin');?></strong></h3>
                     <p><?php _e('Please remember that this tool is free software.', 'cftp_admin'); ?></p>
                     <p><?php _e('It is made with love during the hard-to-find free time of mainly one developer.','cftp_admin'); ?></p>
@@ -30,10 +34,14 @@
                         <a class="btn btn-lg btn-warning" role="button" href="<?php echo REVIEWS_URL; ?>" target="_blank"><?php _e('Leave a review','cftp_admin'); ?></a>
                         <!-- <a class="btn btn-lg btn-primary" role="button" href="mailto:contact@projectsend.org" target="_blank"><?php _e('Send a message','cftp_admin'); ?></a> -->
                         <a class="btn btn-md btn-default" role="button" href="<?php echo BASE_URI; ?>process.php?do=dismiss_upgraded_notice&return_to=<?php echo urlencode($_SERVER['REQUEST_URI']); ?>"><?php _e('Dismiss message','cftp_admin'); ?></a>
-                    </div>
+	                   
+					</div>
                 </div>
             </div>
         </div>
+*/
+?>
+
 <?php
     }
 
